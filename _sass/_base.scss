@@ -289,9 +289,17 @@ ul.task-list input[type="checkbox"] {
 
   .navbar-nav .nav-item .nav-link {
     color: var(--global-text-color);
+    white-space: nowrap;
 
     &:hover {
       color: var(--global-hover-color);
+    }
+
+    // The expanded menu is tight between the md breakpoint (navbar-expand-md) and lg;
+    // tighter spacing keeps all items on one line there.
+    @media (min-width: 768px) and (max-width: 991.98px) {
+      padding-left: 0.3rem;
+      padding-right: 0.3rem;
     }
   }
 
